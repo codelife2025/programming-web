@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML, CSS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="d-header">
+        <div class="d-wrapper row">
+            <a href="#" class="logo"><i class="fa-solid fa-chart-area"></i></a>
+            <!-- გზამკვლევი -->
+            <nav id="main-nav" class="row">
+                <ul class="list row">
+                    <li class="item"><a href="#">ჩვენ შეესახებ</a></li>
+                    <li class="item"><a href="#">მომსახურება</a></li>
+                    <li class="item contacts"><a href="#">კონტაქტი</a></li>
+                </ul>
+                <div class="search row">
+                    <input type="text" placeholder="ძებნა...">
+                    <button class="search-btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+                <i class="fa-solid fa-bars btn-minimized"></i>
+            </nav>
+            <!-- დასრულდა: [#main-nav] გზამკვლევი -->
+        </div>
+    </header>
+    <main class="d-content">
+        <article id="services">
+            <div class="d-wrapper">
+                <header>
+                    <h1 class="title">მომსახურება</h1>
+                </header>
+                <div class="content grid">
+                    <div class="col">
+                        <span class="label">კიბერუსაფრთხოება</span>
+                        <img class="photo" src="images/computers.jpg" alt="Computers">
+                    </div>
+                    <div class="col">
+                        <span class="label">პროგრამული უზრუნველყოფა</span>
+                        <img class="photo" src="images/software.jpg" alt="software">
+                    </div>
+
+                    <div class="col">
+                        <span class="label">მობილური აპლიკაციები</span>
+                        <img class="photo" src="images/mobile1.jpg" alt="mobile1">
+                    </div>
+                    <div class="col">
+                        <span class="label">მონაცემთა ინჟინერია</span>
+                        <img src="images/datascience.jpg" alt="datascience" class="photo">
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+
+</html>
